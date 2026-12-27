@@ -1,0 +1,32 @@
+:root{--fondo:#150a2c;--panel:#221243;--borde:#3d2470;--texto:#efe9ff;--suave:#b9a9dd;--violeta:#a78bfa;--dorado:#facc15;--verde:#84cc16}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--fondo);color:var(--texto);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--violeta)}
+a:focus-visible{outline:3px solid var(--dorado);outline-offset:3px;border-radius:6px}
+.ancho{max-width:1080px;margin:0 auto;padding:0 20px}
+.banner img{width:100%;min-height:150px;object-fit:cover}
+.intro{padding:40px 0 12px;text-align:center}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.15;margin:0 0 14px;font-weight:900;text-wrap:balance}
+h2{font-size:clamp(23px,3.4vw,32px);line-height:1.2;margin:0 0 8px;font-weight:900}
+.intro p{max-width:620px;margin:0 auto 24px;color:var(--suave)}
+.botones{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.boton{display:inline-block;padding:13px 26px;border-radius:12px;font-weight:800;text-decoration:none;border:3px solid #14121c}
+.principal{background:var(--verde);color:#14121c}.principal:hover{background:#9be022}
+.otro{background:#4b2a91;color:#fff}.otro:hover{background:#5d37ae}
+section{padding:44px 0 0}
+section>.ancho>p{margin:0 0 20px;color:var(--suave);max-width:640px}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.dos{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+figure{margin:0;background:var(--panel);border:1px solid var(--borde);border-radius:14px;overflow:hidden}
+.tres img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 72%}
+.dos img{width:100%;aspect-ratio:16/9;object-fit:cover}
+figcaption{padding:12px 16px 14px;font-size:15px;color:var(--suave)}
+figcaption b{display:block;color:var(--dorado);font-size:17px}
+footer{margin-top:56px;padding:26px 0 36px;border-top:1px solid var(--borde);color:var(--suave);font-size:15px;text-align:center}
+.politica{max-width:760px;padding-top:36px}
+.politica h1{font-size:32px}.politica h2{font-size:20px;margin:28px 0 6px;color:#c4b5fd}
+.politica p,.politica li{margin:0 0 10px;overflow-wrap:anywhere}.politica ul{padding-left:22px;margin:0 0 10px}
+.politica hr{border:0;border-top:1px solid var(--borde);margin:48px 0 36px}
+@media(max-width:640px){.tres{grid-template-columns:1fr 1fr}.tres figure:last-child{grid-column:1/-1}.tres figure:last-child img{aspect-ratio:4/3}.dos{grid-template-columns:1fr}}
