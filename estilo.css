@@ -31,6 +31,7 @@ footer{margin-top:56px;padding:26px 0 36px;border-top:1px solid var(--borde);col
 .politica hr{border:0;border-top:1px solid var(--borde);margin:48px 0 36px}
 @media(max-width:640px){.tres{grid-template-columns:1fr 1fr}.tres figure:last-child{grid-column:1/-1}.tres figure:last-child img{aspect-ratio:4/3}.dos{grid-template-columns:1fr}}
 /* guía del juego */
+.guia,.cierre{padding-left:20px;padding-right:20px}
 .guia .volver{margin:0 auto 10px;font-size:15px}.guia h1{margin-bottom:10px}
 .indice{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .indice a{padding:8px 14px;border:1px solid var(--mundo,var(--borde));border-radius:999px;background:var(--panel);color:var(--texto);font-size:15px;font-weight:700;text-decoration:none}
